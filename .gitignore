@@ -1,0 +1,13 @@
+# Maven build outputs
+target/
+
+# Local repository produced by the file:// deploy configuration
+maven-repo/
+
+# Runtime logs
+log/
+
+# IDE files
+.idea/
+*.iml
+.vscode/
